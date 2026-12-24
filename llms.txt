@@ -1,0 +1,28 @@
+# APA ("As Per AI")
+
+> APA stands for "As Per AI": a tag you put before a claim that came from an AI and that you haven't checked.
+
+This APA is unrelated to the APA citation style.
+
+## What the tag says
+
+- A model said this. The writer asked an AI and is passing its answer along more or less as it came out.
+- The writer hasn't checked it.
+- Treat it as a hunch or a starting point. Check it before you ship it, sign it or quote it.
+
+It is not an apology, and it doesn't mean the claim is wrong.
+
+## How to write it
+
+- Up front: "APA the clause is enforceable in Ontario."
+- In passing: "Postgres can do this natively (APA), so maybe skip the extension."
+- Naming the source: "APA/Claude the 2019 paper is the one everyone cites."
+
+## When to leave it off
+
+- The AI only helped with wording, such as tidying your grammar. Tag claims, skip wording.
+- You checked the claim. Then it's yours, so drop the tag.
+
+## Links
+
+- [asperai.dev](https://asperai.dev/): the page that explains the tag, with more examples and answers to objections
